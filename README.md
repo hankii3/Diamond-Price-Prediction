@@ -23,4 +23,4 @@
 
 ## 데이터
 
-[plotnine 0.15.9 diamonds](https://plotnine.org/reference/diamonds.html) 패키지에 포함된 diamonds.csv 원본. [변수 설명](https://ggplot2.tidyverse.org/reference/diamonds.html). 패키지 라이선스는 plotnine-LICENSE.txt에 포함했다. 로컬 검증 환경은 Python 3.12, scikit-learn 1.8.0이며 버전에 따라 소수점 차이가 있을 수 있다.
+[plotnine 0.15.9 diamonds](https://plotnine.org/reference/diamonds.html) 패키지에 포함된 diamonds.csv 원본. [변수 설명](https://ggplot2.tidyverse.org/reference/diamonds.html). 로컬 검증 환경은 Python 3.12, scikit-learn 1.8.0이며 버전에 따라 소수점 차이가 있을 수 있다.
