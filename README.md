@@ -5,9 +5,9 @@
 ## Google Colab 실행 방법
 
 1. GitHub에서 Code → Download ZIP을 누르고 압축을 푼다.
-2. [Colab](https://colab.research.google.com/)에서 파일 → 노트 업로드로 diamond.ipynb를 연다. 기본 CPU 런타임을 사용한다. 별도 패키지 설치나 Google Drive 연결은 필요 없다.
-3. 런타임 → 모두 실행을 누른다. 첫 셀에 파일 선택 버튼이 나오면 압축을 푼 폴더의 diamonds.csv 한 개를 선택한다. 파일 이름은 그대로 둔다. 이미 /content/diamonds.csv 또는 /content/diamonds.csv가 있으면 해당 파일을 바로 읽는다.
-4. 그래프 2개와 모델별 평가 결과를 확인한다. 마지막 셀에서 /content/answer.csv를 생성한다. 왼쪽 파일 탭을 새로고침하면 내려받을 수 있다. index는 원본 데이터의 0부터 시작하는 행 번호다.
+2. [Colab](https://colab.research.google.com/)에서 파일 → 노트 업로드로 diamond.ipynb를 연다. 기본 CPU 런타임을 사용하며, 별도 패키지 설치나 Google Drive 연결은 필요 없다.
+3. 런타임 → 모두 실행을 누른다. 첫 번째 코드 셀에 파일 선택 버튼이 나오면 압축을 푼 폴더 내 data 폴더에 있는 diamonds.csv를 선택한다. 파일 이름은 변경하지 않는다. 이미 /content/data/diamonds.csv 또는 /content/diamonds.csv가 있으면 해당 파일을 바로 읽는다.
+4. 그래프 2개와 모델별 평가 결과를 확인한다. 마지막 셀에서 /content/answer.csv가 생성되며, 왼쪽 파일 탭을 새로고침하면 내려받을 수 있다. index는 원본 데이터의 0부터 시작하는 행 번호다.
 
 ## 실험 결과
 
